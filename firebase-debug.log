@@ -1,0 +1,387 @@
+[debug] [2025-11-25T16:59:03.804Z] ----------------------------------------------------------------------
+[debug] [2025-11-25T16:59:03.805Z] Command:       /home/cacahuete/.nvm/versions/node/v20.19.6/bin/node /home/cacahuete/STA/Practica5/node_modules/.bin/firebase emulators:start --only functions,firestore
+[debug] [2025-11-25T16:59:03.805Z] CLI Version:   13.35.1
+[debug] [2025-11-25T16:59:03.805Z] Platform:      linux
+[debug] [2025-11-25T16:59:03.805Z] Node Version:  v20.19.6
+[debug] [2025-11-25T16:59:03.805Z] Time:          Tue Nov 25 2025 17:59:03 GMT+0100 (hora estándar de Europa central)
+[debug] [2025-11-25T16:59:03.805Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-11-25T16:59:03.929Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] Failed to authenticate, have you run firebase login?
+[warn] ⚠  emulators: You are not currently authenticated so some features may not work correctly. Please run firebase login to authenticate the CLI. 
+[debug] [2025-11-25T16:59:03.981Z] openjdk version "17.0.16" 2025-07-15
+OpenJDK Runtime Environment (build 17.0.16+8-Ubuntu-0ubuntu124.04.1)
+
+[debug] [2025-11-25T16:59:03.981Z] OpenJDK 64-Bit Server VM (build 17.0.16+8-Ubuntu-0ubuntu124.04.1, mixed mode, sharing)
+
+[debug] [2025-11-25T16:59:03.985Z] Parsed Java major version: 17
+[info] i  emulators: Starting emulators: functions, firestore {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: functions, firestore"}}
+[info] i  emulators: Detected demo project ID "demo-practica5", emulated services will use a demo configuration and attempts to access non-emulated services for this project will fail. {"metadata":{"emulator":{"name":"hub"},"message":"Detected demo project ID \"demo-practica5\", emulated services will use a demo configuration and attempts to access non-emulated services for this project will fail."}}
+[debug] [2025-11-25T16:59:03.987Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-11-25T16:59:03.988Z] assigned listening specs for emulators {"user":{"ui":[{"address":"0.0.0.0","family":"IPv4","port":4000}],"firestore":[{"address":"0.0.0.0","family":"IPv4","port":8080}],"firestore.websocket":[{"address":"0.0.0.0","family":"IPv4","port":9150}],"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[warn] ⚠  emulators: It seems that you are running multiple instances of the emulator suite for project demo-practica5. This may result in unexpected behavior. 
+[debug] [2025-11-25T16:59:03.990Z] [hub] writing locator at /tmp/hub-demo-practica5.json
+[debug] [2025-11-25T16:59:03.992Z] [eventarc] Eventarc Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-11-25T16:59:03.992Z] [tasks] Cloud Tasks Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-11-25T16:59:03.992Z] late-assigned ports for functions and eventarc emulators {"user":{"ui":[{"address":"0.0.0.0","family":"IPv4","port":4000}],"firestore":[{"address":"0.0.0.0","family":"IPv4","port":8080}],"firestore.websocket":[{"address":"0.0.0.0","family":"IPv4","port":9150}],"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"functions":[{"address":"0.0.0.0","family":"IPv4","port":5001}],"eventarc":[{"address":"127.0.0.1","family":"IPv4","port":9299}],"tasks":[{"address":"127.0.0.1","family":"IPv4","port":9499}]},"metadata":{"message":"late-assigned ports for functions and eventarc emulators"}}
+[debug] [2025-11-25T16:59:03.997Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"firestore"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2025-11-25T16:59:03.997Z] Ignoring unsupported arg: single_project_mode_error {"metadata":{"emulator":{"name":"firestore"},"message":"Ignoring unsupported arg: single_project_mode_error"}}
+[debug] [2025-11-25T16:59:03.997Z] Starting Firestore Emulator with command {"binary":"java","args":["-Dgoogle.cloud_firestore.debug_log_level=FINE","-Duser.language=en","-jar","/home/cacahuete/.cache/firebase/emulators/cloud-firestore-emulator-v1.19.8.jar","--host","0.0.0.0","--port",8080,"--websocket_port",9150,"--project_id","demo-practica5","--rules","/home/cacahuete/STA/Practica5/firestore.rules","--single_project_mode",true,"--functions_emulator","127.0.0.1:5001"],"optionalArgs":["port","webchannel_port","host","rules","websocket_port","functions_emulator","seed_from_export","project_id","single_project_mode"],"joinArgs":false,"shell":false,"port":8080} {"metadata":{"emulator":{"name":"firestore"},"message":"Starting Firestore Emulator with command {\"binary\":\"java\",\"args\":[\"-Dgoogle.cloud_firestore.debug_log_level=FINE\",\"-Duser.language=en\",\"-jar\",\"/home/cacahuete/.cache/firebase/emulators/cloud-firestore-emulator-v1.19.8.jar\",\"--host\",\"0.0.0.0\",\"--port\",8080,\"--websocket_port\",9150,\"--project_id\",\"demo-practica5\",\"--rules\",\"/home/cacahuete/STA/Practica5/firestore.rules\",\"--single_project_mode\",true,\"--functions_emulator\",\"127.0.0.1:5001\"],\"optionalArgs\":[\"port\",\"webchannel_port\",\"host\",\"rules\",\"websocket_port\",\"functions_emulator\",\"seed_from_export\",\"project_id\",\"single_project_mode\"],\"joinArgs\":false,\"shell\":false,\"port\":8080}"}}
+[info] i  firestore: Firestore Emulator logging to firestore-debug.log {"metadata":{"emulator":{"name":"firestore"},"message":"Firestore Emulator logging to firestore-debug.log"}}
+[debug] [2025-11-25T16:59:04.777Z] Nov 25, 2025 5:59:04 PM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketServer start
+INFO: Started WebSocket server on ws://0.0.0.0:9150
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 5:59:04 PM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketServer start\nINFO: Started WebSocket server on ws://0.0.0.0:9150\n"}}
+[debug] [2025-11-25T16:59:04.812Z] API endpoint: http:// {"metadata":{"emulator":{"name":"firestore"},"message":"API endpoint: http://"}}
+[debug] [2025-11-25T16:59:04.812Z] 0.0.0.0:8080
+If you are using a library that supports the FIRESTORE_EMULATOR_HOST environment variable, run:
+
+   export FIRESTORE_EMULATOR_HOST=0.0.0.0:8080
+
+If you are running a Firestore in Datastore Mode project, run:
+
+   export DATASTORE_EMULATOR_HOST=0.0.0.0:8080
+
+Note: Support for Datastore Mode is in preview. If you encounter any bugs please file at https://github.com/firebase/firebase-tools/issues.
+Dev App Server is now running.
+
+ {"metadata":{"emulator":{"name":"firestore"},"message":"0.0.0.0:8080\nIf you are using a library that supports the FIRESTORE_EMULATOR_HOST environment variable, run:\n\n   export FIRESTORE_EMULATOR_HOST=0.0.0.0:8080\n\nIf you are running a Firestore in Datastore Mode project, run:\n\n   export DATASTORE_EMULATOR_HOST=0.0.0.0:8080\n\nNote: Support for Datastore Mode is in preview. If you encounter any bugs please file at https://github.com/firebase/firebase-tools/issues.\nDev App Server is now running.\n\n"}}
+[info] ✔  firestore: Firestore Emulator UI websocket is running on 9150. {"metadata":{"emulator":{"name":"firestore"},"message":"Firestore Emulator UI websocket is running on 9150."}}
+[info] i  functions: Watching "/home/cacahuete/STA/Practica5/functions" for Cloud Functions... {"metadata":{"emulator":{"name":"functions"},"message":"Watching \"/home/cacahuete/STA/Practica5/functions\" for Cloud Functions..."}}
+[debug] [2025-11-25T16:59:05.023Z] Validating nodejs source
+[warn] ⚠  functions: package.json indicates an outdated version of firebase-functions. Please upgrade using npm install --save firebase-functions@latest in your functions directory. 
+[warn] ⚠  functions: Please note that there will be breaking changes when you upgrade. 
+[debug] [2025-11-25T16:59:05.406Z] > [functions] package.json contents: {
+  "name": "functions",
+  "description": "Cloud Functions for Firebase",
+  "scripts": {
+    "serve": "firebase emulators:start --only functions",
+    "shell": "firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "18"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "firebase-admin": "^11.8.0",
+    "firebase-functions": "^4.3.1"
+  },
+  "private": true
+}
+[debug] [2025-11-25T16:59:05.406Z] Building nodejs source
+[debug] [2025-11-25T16:59:05.406Z] Failed to find version of module node: reached end of search path /home/cacahuete/STA/Practica5/functions/node_modules
+[warn] ⚠  functions: Your requested "node" version "18" doesn't match your global version "20". Using node@20 from host. 
+[info] i  functions: You are using a version of firebase-functions SDK (4.9.0) that does not have support for the newest Firebase Extensions features. Please update firebase-functions SDK to >=5.1.0 to use them correctly 
+[debug] [2025-11-25T16:59:05.408Z] Could not find functions.yaml. Must use http discovery
+[debug] [2025-11-25T16:59:05.409Z] Found firebase-functions binary at '/home/cacahuete/STA/Practica5/functions/node_modules/.bin/firebase-functions'
+[info] Serving at port 8352
+
+[debug] [2025-11-25T16:59:05.656Z] Got response from /__/functions.yaml {"endpoints":{"saveData":{"platform":"gcfv1","availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":null,"ingressSettings":null,"serviceAccountEmail":null,"vpc":null,"httpsTrigger":{},"entryPoint":"saveData"}},"specVersion":"v1alpha1","requiredAPIs":[]}
+[info] ✔  functions: Loaded functions definitions from source: saveData. {"metadata":{"emulator":{"name":"functions"},"message":"Loaded functions definitions from source: saveData."}}
+[info] ✔  functions[us-central1-saveData]: http function initialized (http://127.0.0.1:5001/demo-practica5/us-central1/saveData). {"metadata":{"emulator":{"name":"functions"},"message":"http function initialized (http://127.0.0.1:5001/demo-practica5/us-central1/saveData)."}}
+[debug] [2025-11-25T16:59:09.687Z] Could not find VSCode notification endpoint: FetchError: request to http://localhost:40001/vscode/notify failed, reason: connect ECONNREFUSED 127.0.0.1:40001. If you are not running the Firebase Data Connect VSCode extension, this is expected and not an issue.
+[info] 
+┌─────────────────────────────────────────────────────────────┐
+│ ✔  All emulators ready! It is now safe to connect your app. │
+│ i  View Emulator UI at http://127.0.0.1:4000/               │
+└─────────────────────────────────────────────────────────────┘
+
+┌───────────┬──────────────┬─────────────────────────────────┐
+│ Emulator  │ Host:Port    │ View in Emulator UI             │
+├───────────┼──────────────┼─────────────────────────────────┤
+│ Functions │ 0.0.0.0:5001 │ http://127.0.0.1:4000/functions │
+├───────────┼──────────────┼─────────────────────────────────┤
+│ Firestore │ 0.0.0.0:8080 │ http://127.0.0.1:4000/firestore │
+└───────────┴──────────────┴─────────────────────────────────┘
+  Emulator Hub host: 127.0.0.1 port: 4400
+  Other reserved ports: 4500, 9150
+
+Issues? Report them at https://github.com/firebase/firebase-tools/issues and attach the *-debug.log files.
+ 
+[debug] [2025-11-25T16:59:36.959Z] [work-queue] {"queuedWork":["/demo-practica5/us-central1/saveData-2025-11-25T16:59:36.959Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2025-11-25T16:59:36.959Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/demo-practica5/us-central1/saveData-2025-11-25T16:59:36.959Z"],"workRunningCount":1}
+[debug] [2025-11-25T16:59:36.960Z] Accepted request POST /demo-practica5/us-central1/saveData --> us-central1-saveData
+[debug] [2025-11-25T16:59:36.960Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2025-11-25T16:59:36.961Z] [functions] Got req.url=/demo-practica5/us-central1/saveData, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/demo-practica5/us-central1/saveData, mapping to path=/"}}
+[debug] [2025-11-25T16:59:36.967Z] [worker-pool] addWorker(us-central1-saveData) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] addWorker(us-central1-saveData)"}}
+[debug] [2025-11-25T16:59:36.968Z] [worker-pool] Adding worker with key us-central1-saveData, total=1 {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] Adding worker with key us-central1-saveData, total=1"}}
+[debug] [2025-11-25T16:59:37.331Z] [runtime-status] [9022] Resolved module firebase-admin {"declared":true,"installed":true,"version":"11.11.1","resolution":"/home/cacahuete/STA/Practica5/functions/node_modules/firebase-admin/lib/index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[runtime-status] [9022] Resolved module firebase-admin {\"declared\":true,\"installed\":true,\"version\":\"11.11.1\",\"resolution\":\"/home/cacahuete/STA/Practica5/functions/node_modules/firebase-admin/lib/index.js\"}"}}
+[debug] [2025-11-25T16:59:37.331Z] [runtime-status] [9022] Resolved module firebase-functions {"declared":true,"installed":true,"version":"4.9.0","resolution":"/home/cacahuete/STA/Practica5/functions/node_modules/firebase-functions/lib/v1/index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[runtime-status] [9022] Resolved module firebase-functions {\"declared\":true,\"installed\":true,\"version\":\"4.9.0\",\"resolution\":\"/home/cacahuete/STA/Practica5/functions/node_modules/firebase-functions/lib/v1/index.js\"}"}}
+[debug] [2025-11-25T16:59:37.331Z] [runtime-status] [9022] Outgoing network have been stubbed. [{"name":"http","status":"mocked"},{"name":"http","status":"mocked"},{"name":"https","status":"mocked"},{"name":"https","status":"mocked"},{"name":"net","status":"mocked"}] {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[runtime-status] [9022] Outgoing network have been stubbed. [{\"name\":\"http\",\"status\":\"mocked\"},{\"name\":\"http\",\"status\":\"mocked\"},{\"name\":\"https\",\"status\":\"mocked\"},{\"name\":\"https\",\"status\":\"mocked\"},{\"name\":\"net\",\"status\":\"mocked\"}]"}}
+[debug] [2025-11-25T16:59:37.332Z] [runtime-status] [9022] Resolved module firebase-functions {"declared":true,"installed":true,"version":"4.9.0","resolution":"/home/cacahuete/STA/Practica5/functions/node_modules/firebase-functions/lib/v1/index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[runtime-status] [9022] Resolved module firebase-functions {\"declared\":true,\"installed\":true,\"version\":\"4.9.0\",\"resolution\":\"/home/cacahuete/STA/Practica5/functions/node_modules/firebase-functions/lib/v1/index.js\"}"}}
+[debug] [2025-11-25T16:59:37.394Z] [runtime-status] [9022] Checked functions.config() {"config":{}} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[runtime-status] [9022] Checked functions.config() {\"config\":{}}"}}
+[debug] [2025-11-25T16:59:37.394Z] [runtime-status] [9022] firebase-functions has been stubbed. {"functionsResolution":{"declared":true,"installed":true,"version":"4.9.0","resolution":"/home/cacahuete/STA/Practica5/functions/node_modules/firebase-functions/lib/v1/index.js"}} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[runtime-status] [9022] firebase-functions has been stubbed. {\"functionsResolution\":{\"declared\":true,\"installed\":true,\"version\":\"4.9.0\",\"resolution\":\"/home/cacahuete/STA/Practica5/functions/node_modules/firebase-functions/lib/v1/index.js\"}}"}}
+[debug] [2025-11-25T16:59:37.394Z] [runtime-status] [9022] Resolved module firebase-functions {"declared":true,"installed":true,"version":"4.9.0","resolution":"/home/cacahuete/STA/Practica5/functions/node_modules/firebase-functions/lib/v1/index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[runtime-status] [9022] Resolved module firebase-functions {\"declared\":true,\"installed\":true,\"version\":\"4.9.0\",\"resolution\":\"/home/cacahuete/STA/Practica5/functions/node_modules/firebase-functions/lib/v1/index.js\"}"}}
+[debug] [2025-11-25T16:59:37.394Z] [runtime-status] [9022] Resolved module firebase-admin {"declared":true,"installed":true,"version":"11.11.1","resolution":"/home/cacahuete/STA/Practica5/functions/node_modules/firebase-admin/lib/index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[runtime-status] [9022] Resolved module firebase-admin {\"declared\":true,\"installed\":true,\"version\":\"11.11.1\",\"resolution\":\"/home/cacahuete/STA/Practica5/functions/node_modules/firebase-admin/lib/index.js\"}"}}
+[debug] [2025-11-25T16:59:37.395Z] [runtime-status] [9022] Resolved module firebase-functions {"declared":true,"installed":true,"version":"4.9.0","resolution":"/home/cacahuete/STA/Practica5/functions/node_modules/firebase-functions/lib/v1/index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[runtime-status] [9022] Resolved module firebase-functions {\"declared\":true,\"installed\":true,\"version\":\"4.9.0\",\"resolution\":\"/home/cacahuete/STA/Practica5/functions/node_modules/firebase-functions/lib/v1/index.js\"}"}}
+[debug] [2025-11-25T16:59:37.395Z] [runtime-status] [9022] firebase-admin has been stubbed. {"adminResolution":{"declared":true,"installed":true,"version":"11.11.1","resolution":"/home/cacahuete/STA/Practica5/functions/node_modules/firebase-admin/lib/index.js"}} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[runtime-status] [9022] firebase-admin has been stubbed. {\"adminResolution\":{\"declared\":true,\"installed\":true,\"version\":\"11.11.1\",\"resolution\":\"/home/cacahuete/STA/Practica5/functions/node_modules/firebase-admin/lib/index.js\"}}"}}
+[debug] [2025-11-25T16:59:37.396Z] [runtime-status] [9022] initializeApp(DEFAULT) {"storageBucket":"demo-practica5.appspot.com","databaseURL":"https://demo-practica5.firebaseio.com","projectId":"demo-practica5"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[runtime-status] [9022] initializeApp(DEFAULT) {\"storageBucket\":\"demo-practica5.appspot.com\",\"databaseURL\":\"https://demo-practica5.firebaseio.com\",\"projectId\":\"demo-practica5\"}"}}
+[debug] [2025-11-25T16:59:37.399Z] [runtime-status] [9022] Functions runtime initialized. {"cwd":"/home/cacahuete/STA/Practica5/functions","node_version":"20.19.6"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[runtime-status] [9022] Functions runtime initialized. {\"cwd\":\"/home/cacahuete/STA/Practica5/functions\",\"node_version\":\"20.19.6\"}"}}
+[debug] [2025-11-25T16:59:37.399Z] [runtime-status] [9022] Listening to port: /tmp/fire_emu_39a7b35f43c31955.sock {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[runtime-status] [9022] Listening to port: /tmp/fire_emu_39a7b35f43c31955.sock"}}
+[debug] [2025-11-25T16:59:37.479Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE"}}
+[debug] [2025-11-25T16:59:37.479Z] [worker-pool] submitRequest(triggerId=us-central1-saveData) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-saveData)"}}
+[info] i  functions: Beginning execution of "us-central1-saveData" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Beginning execution of \"us-central1-saveData\""}}
+[debug] [2025-11-25T16:59:37.481Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: BUSY"}}
+[debug] [2025-11-25T16:59:37.666Z] Nov 25, 2025 5:59:37 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 5:59:37 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected HTTP/2 connection.\n"}}
+[debug] [2025-11-25T16:59:38.093Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-saveData" in 613.099662ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finished \"us-central1-saveData\" in 613.099662ms"}}
+[debug] [2025-11-25T16:59:38.094Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE"}}
+[debug] [2025-11-25T16:59:38.094Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2025-11-25T16:59:38.094Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2025-11-25T16:59:38.095Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2025-11-25T17:00:00.766Z] Nov 25, 2025 6:00:00 PM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketChannelHandler initChannel
+INFO: Connected to new websocket client
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:00:00 PM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketChannelHandler initChannel\nINFO: Connected to new websocket client\n"}}
+[debug] [2025-11-25T17:05:53.164Z] [work-queue] {"queuedWork":["/demo-practica5/us-central1/saveData-2025-11-25T17:05:53.164Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2025-11-25T17:05:53.165Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/demo-practica5/us-central1/saveData-2025-11-25T17:05:53.164Z"],"workRunningCount":1}
+[debug] [2025-11-25T17:05:53.165Z] Accepted request GET /demo-practica5/us-central1/saveData --> us-central1-saveData
+[debug] [2025-11-25T17:05:53.165Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2025-11-25T17:05:53.166Z] [functions] Got req.url=/demo-practica5/us-central1/saveData, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/demo-practica5/us-central1/saveData, mapping to path=/"}}
+[debug] [2025-11-25T17:05:53.166Z] [worker-pool] submitRequest(triggerId=us-central1-saveData) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-saveData)"}}
+[info] i  functions: Beginning execution of "us-central1-saveData" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Beginning execution of \"us-central1-saveData\""}}
+[debug] [2025-11-25T17:05:53.167Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: BUSY"}}
+[debug] [2025-11-25T17:05:53.187Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-saveData" in 19.937302ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finished \"us-central1-saveData\" in 19.937302ms"}}
+[debug] [2025-11-25T17:05:53.187Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE"}}
+[debug] [2025-11-25T17:05:53.187Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2025-11-25T17:05:53.187Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2025-11-25T17:05:53.187Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2025-11-25T17:05:53.676Z] [work-queue] {"queuedWork":["/demo-practica5/us-central1/saveData-2025-11-25T17:05:53.676Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2025-11-25T17:05:53.676Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/demo-practica5/us-central1/saveData-2025-11-25T17:05:53.676Z"],"workRunningCount":1}
+[debug] [2025-11-25T17:05:53.676Z] Accepted request GET /demo-practica5/us-central1/saveData --> us-central1-saveData
+[debug] [2025-11-25T17:05:53.676Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2025-11-25T17:05:53.676Z] [functions] Got req.url=/demo-practica5/us-central1/saveData, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/demo-practica5/us-central1/saveData, mapping to path=/"}}
+[debug] [2025-11-25T17:05:53.676Z] [worker-pool] submitRequest(triggerId=us-central1-saveData) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-saveData)"}}
+[info] i  functions: Beginning execution of "us-central1-saveData" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Beginning execution of \"us-central1-saveData\""}}
+[debug] [2025-11-25T17:05:53.677Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: BUSY"}}
+[debug] [2025-11-25T17:05:53.690Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-saveData" in 13.584448ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finished \"us-central1-saveData\" in 13.584448ms"}}
+[debug] [2025-11-25T17:05:53.691Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE"}}
+[debug] [2025-11-25T17:05:53.691Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2025-11-25T17:05:53.691Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2025-11-25T17:05:53.691Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2025-11-25T17:05:53.809Z] [work-queue] {"queuedWork":["/demo-practica5/us-central1/saveData-2025-11-25T17:05:53.809Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2025-11-25T17:05:53.809Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/demo-practica5/us-central1/saveData-2025-11-25T17:05:53.809Z"],"workRunningCount":1}
+[debug] [2025-11-25T17:05:53.809Z] Accepted request GET /demo-practica5/us-central1/saveData --> us-central1-saveData
+[debug] [2025-11-25T17:05:53.809Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2025-11-25T17:05:53.810Z] [functions] Got req.url=/demo-practica5/us-central1/saveData, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/demo-practica5/us-central1/saveData, mapping to path=/"}}
+[debug] [2025-11-25T17:05:53.810Z] [worker-pool] submitRequest(triggerId=us-central1-saveData) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-saveData)"}}
+[info] i  functions: Beginning execution of "us-central1-saveData" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Beginning execution of \"us-central1-saveData\""}}
+[debug] [2025-11-25T17:05:53.810Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: BUSY"}}
+[debug] [2025-11-25T17:05:53.820Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-saveData" in 10.257817ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finished \"us-central1-saveData\" in 10.257817ms"}}
+[debug] [2025-11-25T17:05:53.820Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE"}}
+[debug] [2025-11-25T17:05:53.821Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2025-11-25T17:05:53.821Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2025-11-25T17:05:53.821Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2025-11-25T17:05:53.907Z] [work-queue] {"queuedWork":["/demo-practica5/us-central1/saveData-2025-11-25T17:05:53.907Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2025-11-25T17:05:53.907Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/demo-practica5/us-central1/saveData-2025-11-25T17:05:53.907Z"],"workRunningCount":1}
+[debug] [2025-11-25T17:05:53.907Z] Accepted request GET /demo-practica5/us-central1/saveData --> us-central1-saveData
+[debug] [2025-11-25T17:05:53.907Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2025-11-25T17:05:53.907Z] [functions] Got req.url=/demo-practica5/us-central1/saveData, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/demo-practica5/us-central1/saveData, mapping to path=/"}}
+[debug] [2025-11-25T17:05:53.907Z] [worker-pool] submitRequest(triggerId=us-central1-saveData) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-saveData)"}}
+[info] i  functions: Beginning execution of "us-central1-saveData" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Beginning execution of \"us-central1-saveData\""}}
+[debug] [2025-11-25T17:05:53.907Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: BUSY"}}
+[debug] [2025-11-25T17:05:53.923Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-saveData" in 15.837482ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finished \"us-central1-saveData\" in 15.837482ms"}}
+[debug] [2025-11-25T17:05:53.924Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE"}}
+[debug] [2025-11-25T17:05:53.924Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2025-11-25T17:05:53.924Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2025-11-25T17:05:53.924Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2025-11-25T17:05:54.031Z] [work-queue] {"queuedWork":["/demo-practica5/us-central1/saveData-2025-11-25T17:05:54.031Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2025-11-25T17:05:54.032Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/demo-practica5/us-central1/saveData-2025-11-25T17:05:54.031Z"],"workRunningCount":1}
+[debug] [2025-11-25T17:05:54.032Z] Accepted request GET /demo-practica5/us-central1/saveData --> us-central1-saveData
+[debug] [2025-11-25T17:05:54.032Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2025-11-25T17:05:54.032Z] [functions] Got req.url=/demo-practica5/us-central1/saveData, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/demo-practica5/us-central1/saveData, mapping to path=/"}}
+[debug] [2025-11-25T17:05:54.032Z] [worker-pool] submitRequest(triggerId=us-central1-saveData) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-saveData)"}}
+[info] i  functions: Beginning execution of "us-central1-saveData" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Beginning execution of \"us-central1-saveData\""}}
+[debug] [2025-11-25T17:05:54.033Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: BUSY"}}
+[debug] [2025-11-25T17:05:54.044Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-saveData" in 11.425515ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finished \"us-central1-saveData\" in 11.425515ms"}}
+[debug] [2025-11-25T17:05:54.044Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE"}}
+[debug] [2025-11-25T17:05:54.044Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2025-11-25T17:05:54.044Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2025-11-25T17:05:54.044Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2025-11-25T17:05:54.175Z] [work-queue] {"queuedWork":["/demo-practica5/us-central1/saveData-2025-11-25T17:05:54.175Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2025-11-25T17:05:54.176Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/demo-practica5/us-central1/saveData-2025-11-25T17:05:54.175Z"],"workRunningCount":1}
+[debug] [2025-11-25T17:05:54.176Z] Accepted request GET /demo-practica5/us-central1/saveData --> us-central1-saveData
+[debug] [2025-11-25T17:05:54.176Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2025-11-25T17:05:54.176Z] [functions] Got req.url=/demo-practica5/us-central1/saveData, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/demo-practica5/us-central1/saveData, mapping to path=/"}}
+[debug] [2025-11-25T17:05:54.176Z] [worker-pool] submitRequest(triggerId=us-central1-saveData) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-saveData)"}}
+[info] i  functions: Beginning execution of "us-central1-saveData" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Beginning execution of \"us-central1-saveData\""}}
+[debug] [2025-11-25T17:05:54.177Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: BUSY"}}
+[debug] [2025-11-25T17:05:54.192Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-saveData" in 15.454699ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finished \"us-central1-saveData\" in 15.454699ms"}}
+[debug] [2025-11-25T17:05:54.192Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE"}}
+[debug] [2025-11-25T17:05:54.193Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2025-11-25T17:05:54.193Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2025-11-25T17:05:54.193Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2025-11-25T17:05:54.358Z] [work-queue] {"queuedWork":["/demo-practica5/us-central1/saveData-2025-11-25T17:05:54.358Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2025-11-25T17:05:54.358Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/demo-practica5/us-central1/saveData-2025-11-25T17:05:54.358Z"],"workRunningCount":1}
+[debug] [2025-11-25T17:05:54.358Z] Accepted request GET /demo-practica5/us-central1/saveData --> us-central1-saveData
+[debug] [2025-11-25T17:05:54.358Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2025-11-25T17:05:54.359Z] [functions] Got req.url=/demo-practica5/us-central1/saveData, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/demo-practica5/us-central1/saveData, mapping to path=/"}}
+[debug] [2025-11-25T17:05:54.359Z] [worker-pool] submitRequest(triggerId=us-central1-saveData) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-saveData)"}}
+[info] i  functions: Beginning execution of "us-central1-saveData" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Beginning execution of \"us-central1-saveData\""}}
+[debug] [2025-11-25T17:05:54.359Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: BUSY"}}
+[debug] [2025-11-25T17:05:54.369Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-saveData" in 10.135208ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finished \"us-central1-saveData\" in 10.135208ms"}}
+[debug] [2025-11-25T17:05:54.369Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE"}}
+[debug] [2025-11-25T17:05:54.369Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2025-11-25T17:05:54.369Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2025-11-25T17:05:54.369Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2025-11-25T17:05:55.043Z] [work-queue] {"queuedWork":["/demo-practica5/us-central1/saveData-2025-11-25T17:05:55.043Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2025-11-25T17:05:55.044Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/demo-practica5/us-central1/saveData-2025-11-25T17:05:55.043Z"],"workRunningCount":1}
+[debug] [2025-11-25T17:05:55.044Z] Accepted request GET /demo-practica5/us-central1/saveData --> us-central1-saveData
+[debug] [2025-11-25T17:05:55.044Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2025-11-25T17:05:55.044Z] [functions] Got req.url=/demo-practica5/us-central1/saveData, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/demo-practica5/us-central1/saveData, mapping to path=/"}}
+[debug] [2025-11-25T17:05:55.044Z] [worker-pool] submitRequest(triggerId=us-central1-saveData) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-saveData)"}}
+[info] i  functions: Beginning execution of "us-central1-saveData" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Beginning execution of \"us-central1-saveData\""}}
+[debug] [2025-11-25T17:05:55.045Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: BUSY"}}
+[debug] [2025-11-25T17:05:55.061Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-saveData" in 16.842315ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finished \"us-central1-saveData\" in 16.842315ms"}}
+[debug] [2025-11-25T17:05:55.062Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE"}}
+[debug] [2025-11-25T17:05:55.062Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2025-11-25T17:05:55.062Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2025-11-25T17:05:55.063Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2025-11-25T17:06:25.207Z] Nov 25, 2025 6:06:25 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+Nov 25, 2025 6:06:25 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:06:25 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\nNov 25, 2025 6:06:25 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:06:25.207Z] Nov 25, 2025 6:06:25 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:06:25 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:06:25.235Z] Nov 25, 2025 6:06:25 PM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketChannelHandler channelClosed
+INFO: Websocket client disconnected
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:06:25 PM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketChannelHandler channelClosed\nINFO: Websocket client disconnected\n"}}
+[debug] [2025-11-25T17:06:25.235Z] Nov 25, 2025 6:06:25 PM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketChannelHandler initChannel
+INFO: Connected to new websocket client
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:06:25 PM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketChannelHandler initChannel\nINFO: Connected to new websocket client\n"}}
+[debug] [2025-11-25T17:06:25.242Z] Nov 25, 2025 6:06:25 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:06:25 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:06:25.274Z] Nov 25, 2025 6:06:25 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:06:25 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:06:25.319Z] Nov 25, 2025 6:06:25 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:06:25 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:06:25.428Z] Nov 25, 2025 6:06:25 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:06:25 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:06:25.448Z] Nov 25, 2025 6:06:25 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:06:25 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:06:27.217Z] Nov 25, 2025 6:06:27 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:06:27 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:06:28.411Z] Nov 25, 2025 6:06:28 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:06:28 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:06:29.478Z] Nov 25, 2025 6:06:29 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:06:29 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:06:30.359Z] Nov 25, 2025 6:06:30 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:06:30 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:06:31.296Z] Nov 25, 2025 6:06:31 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:06:31 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:06:32.319Z] Nov 25, 2025 6:06:32 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:06:32 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:07:15.803Z] [work-queue] {"queuedWork":["/demo-practica5/us-central1/saveData-2025-11-25T17:07:15.803Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2025-11-25T17:07:15.804Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/demo-practica5/us-central1/saveData-2025-11-25T17:07:15.803Z"],"workRunningCount":1}
+[debug] [2025-11-25T17:07:15.804Z] Accepted request OPTIONS /demo-practica5/us-central1/saveData --> us-central1-saveData
+[debug] [2025-11-25T17:07:15.804Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2025-11-25T17:07:15.804Z] [functions] Got req.url=/demo-practica5/us-central1/saveData, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/demo-practica5/us-central1/saveData, mapping to path=/"}}
+[debug] [2025-11-25T17:07:15.804Z] [worker-pool] submitRequest(triggerId=us-central1-saveData) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-saveData)"}}
+[info] i  functions: Beginning execution of "us-central1-saveData" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Beginning execution of \"us-central1-saveData\""}}
+[debug] [2025-11-25T17:07:15.805Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: BUSY"}}
+[debug] [2025-11-25T17:07:15.807Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-saveData" in 2.45977ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finished \"us-central1-saveData\" in 2.45977ms"}}
+[debug] [2025-11-25T17:07:15.808Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE"}}
+[debug] [2025-11-25T17:07:15.808Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2025-11-25T17:07:15.808Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2025-11-25T17:07:15.808Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2025-11-25T17:07:15.809Z] [work-queue] {"queuedWork":["/demo-practica5/us-central1/saveData-2025-11-25T17:07:15.809Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2025-11-25T17:07:15.810Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/demo-practica5/us-central1/saveData-2025-11-25T17:07:15.809Z"],"workRunningCount":1}
+[debug] [2025-11-25T17:07:15.810Z] Accepted request POST /demo-practica5/us-central1/saveData --> us-central1-saveData
+[debug] [2025-11-25T17:07:15.810Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2025-11-25T17:07:15.810Z] [functions] Got req.url=/demo-practica5/us-central1/saveData, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/demo-practica5/us-central1/saveData, mapping to path=/"}}
+[debug] [2025-11-25T17:07:15.810Z] [worker-pool] submitRequest(triggerId=us-central1-saveData) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-saveData)"}}
+[info] i  functions: Beginning execution of "us-central1-saveData" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Beginning execution of \"us-central1-saveData\""}}
+[debug] [2025-11-25T17:07:15.810Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: BUSY"}}
+[debug] [2025-11-25T17:07:15.826Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-saveData" in 16.162516ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finished \"us-central1-saveData\" in 16.162516ms"}}
+[debug] [2025-11-25T17:07:15.826Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE"}}
+[debug] [2025-11-25T17:07:15.827Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2025-11-25T17:07:15.827Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2025-11-25T17:07:15.827Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2025-11-25T17:07:15.832Z] Nov 25, 2025 6:07:15 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:07:15 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:07:44.190Z] [work-queue] {"queuedWork":["/demo-practica5/us-central1/saveData-2025-11-25T17:07:44.189Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2025-11-25T17:07:44.190Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/demo-practica5/us-central1/saveData-2025-11-25T17:07:44.189Z"],"workRunningCount":1}
+[debug] [2025-11-25T17:07:44.190Z] Accepted request POST /demo-practica5/us-central1/saveData --> us-central1-saveData
+[debug] [2025-11-25T17:07:44.190Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2025-11-25T17:07:44.190Z] [functions] Got req.url=/demo-practica5/us-central1/saveData, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/demo-practica5/us-central1/saveData, mapping to path=/"}}
+[debug] [2025-11-25T17:07:44.190Z] [worker-pool] submitRequest(triggerId=us-central1-saveData) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-saveData)"}}
+[info] i  functions: Beginning execution of "us-central1-saveData" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Beginning execution of \"us-central1-saveData\""}}
+[debug] [2025-11-25T17:07:44.191Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: BUSY"}}
+[debug] [2025-11-25T17:07:44.208Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-saveData" in 17.814005ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finished \"us-central1-saveData\" in 17.814005ms"}}
+[debug] [2025-11-25T17:07:44.209Z] [worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"[worker-us-central1-saveData-2b2d2de6-9037-4f8d-a548-4cb42d6103bf]: IDLE"}}
+[debug] [2025-11-25T17:07:44.209Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2025-11-25T17:07:44.209Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-saveData"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2025-11-25T17:07:44.209Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2025-11-25T17:08:29.513Z] Nov 25, 2025 6:08:29 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:08:29 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:09:15.511Z] Nov 25, 2025 6:09:15 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:09:15 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:10:01.511Z] Nov 25, 2025 6:10:01 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:10:01 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:10:47.511Z] Nov 25, 2025 6:10:47 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:10:47 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:11:33.507Z] Nov 25, 2025 6:11:33 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:11:33 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:12:19.509Z] Nov 25, 2025 6:12:19 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:12:19 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:13:05.507Z] Nov 25, 2025 6:13:05 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:13:05 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:13:51.503Z] Nov 25, 2025 6:13:51 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:13:51 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:14:37.507Z] Nov 25, 2025 6:14:37 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:14:37 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:15:23.504Z] Nov 25, 2025 6:15:23 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:15:23 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:16:09.506Z] Nov 25, 2025 6:16:09 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:16:09 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:16:55.508Z] Nov 25, 2025 6:16:55 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:16:55 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:17:41.508Z] Nov 25, 2025 6:17:41 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:17:41 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:18:27.505Z] Nov 25, 2025 6:18:27 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:18:27 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}
+[debug] [2025-11-25T17:19:13.505Z] Nov 25, 2025 6:19:13 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 25, 2025 6:19:13 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\nINFO: Detected non-HTTP/2 connection.\n"}}

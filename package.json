@@ -1,0 +1,13 @@
+{
+  "name": "practica5-paas-serverless",
+  "version": "1.0.0",
+  "scripts": {
+    "start:frontend": "cd frontend && npm run dev",
+    "start:emulators": "firebase emulators:start",
+    "start": "concurrently \"npm run start:emulators\" \"npm run start:frontend\""
+  },
+  "devDependencies": {
+    "firebase-tools": "^13.0.0",
+    "concurrently": "^8.0.0"
+  }
+}
