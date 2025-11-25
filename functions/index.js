@@ -1,43 +1,62 @@
+/**
+ * Import function triggers from their respective submodules:
+ *
+ * const {onCall} = require("firebase-functions/v2/https");
+ * const {onDocumentWritten} = require("firebase-functions/v2/firestore");
+ *
+ * See a full list of supported triggers at https://firebase.google.com/docs/functions
+ */
+
+const {setGlobalOptions} = require("firebase-functions");
+const {onRequest} = require("firebase-functions/https");
+const logger = require("firebase-functions/logger");
+
+// For cost control, you can set the maximum number of containers that can be
+// running at the same time. This helps mitigate the impact of unexpected
+// traffic spikes by instead downgrading performance. This limit is a
+// per-function limit. You can override the limit for each function using the
+// `maxInstances` option in the function's options, e.g.
+// `onRequest({ maxInstances: 5 }, (req, res) => { ... })`.
+// NOTE: setGlobalOptions does not apply to functions using the v1 API. V1
+// functions should each use functions.runWith({ maxInstances: 10 }) instead.
+// In the v1 API, each function can only serve one request per container, so
+// this will be the maximum concurrent request count.
+setGlobalOptions({ maxInstances: 10 });
+
+// Create and deploy your first functions
+// https://firebase.google.com/docs/functions/get-started
+
+// exports.helloWorld = onRequest((request, response) => {
+//   logger.info("Hello logs!", {structuredData: true});
+//   response.send("Hello from Firebase!");
+// });
+
+
 const functions = require("firebase-functions");
-const admin = require("firebase-admin");
+// Si vas a guardar en base de datos real luego, necesitarás admin
+// const admin = require("firebase-admin");
+// admin.initializeApp();
 
-admin.initializeApp();
+exports.guardarDatos = functions.https.onRequest((request, response) => {
+  // Habilitar CORS para que tu React local pueda llamar a esta función
+  response.set('Access-Control-Allow-Origin', '*');
 
-exports.saveData = functions.https.onRequest(async (req, res) => {
-  // Enable CORS
-  res.set('Access-Control-Allow-Origin', '*');
-  
-  if (req.method === 'OPTIONS') {
-    // Send response to OPTIONS requests
-    res.set('Access-Control-Allow-Methods', 'GET, POST');
-    res.set('Access-Control-Allow-Headers', 'Content-Type');
-    res.set('Access-Control-Max-Age', '3600');
-    res.status(204).send('');
+  if (request.method === 'OPTIONS') {
+    // Enviar respuesta para las solicitudes pre-flight de CORS
+    response.set('Access-Control-Allow-Methods', 'GET, POST');
+    response.set('Access-Control-Allow-Headers', 'Content-Type');
+    response.status(204).send('');
     return;
   }
 
-  const text = req.body.text || "No text provided";
-  
-  // Format date as requested: “2025-25-11_18:30:02”
-  // Note: JS Date formatting is a bit manual to match exact string
-  const now = new Date();
-  const pad = (n) => n.toString().padStart(2, '0');
-  const dateStr = `${now.getFullYear()}-${pad(now.getDate())}-${pad(now.getMonth() + 1)}_${pad(now.getHours())}:${pad(now.getMinutes())}:${pad(now.getSeconds())}`;
+  const textoInput = request.body.texto || "Sin texto";
+  const fechaActual = new Date().toISOString(); // Formato ejemplo: 2025-11-25T18:30:00
 
-  const dataToSave = {
-    [dateStr]: text
+  // Estructura pedida
+  const respuesta = {
+    [fechaActual]: textoInput
   };
 
-  try {
-    // Save to Firestore collection 'demo_inputs'
-    await admin.firestore().collection('demo_inputs').add(dataToSave);
-    
-    res.json({ 
-      message: "Data saved successfully", 
-      savedData: dataToSave 
-    });
-  } catch (error) {
-    console.error("Error saving data", error);
-    res.status(500).send({ error: error.message });
-  }
+  // Aquí podrías guardar en Firestore, por ahora devolvemos el JSON
+  response.status(200).send(respuesta);
 });
